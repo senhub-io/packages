@@ -186,6 +186,13 @@
         {
           "channel": "stable",
           "complete": true,
+          "date": "2026-12-02T23:07:08Z",
+          "manifest_url": "https://packages.senhub.io/releases/0.7.2/manifest.json",
+          "version": "0.7.2"
+        },
+        {
+          "channel": "stable",
+          "complete": true,
           "date": "2026-11-12T22:02:14Z",
           "manifest_url": "https://packages.senhub.io/releases/0.7.1/manifest.json",
           "version": "0.7.1"
