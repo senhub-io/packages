@@ -4,35 +4,35 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Thu, 12 Nov 2026 21:51:14 +0000
+Date: Wed, 02 Dec 2026 22:58:25 +0000
 Description: SenHub Agent packages (stable channel)
 Label: SenHub Agent
 Origin: Sensor Factory
 Suite: stable
 MD5Sum:
- 037b36e22fac713b4e8f7db83c0b16f1             8990 main/binary-amd64/Packages
- dd42c07c1785087b02bf231d3895a291             2387 main/binary-amd64/Packages.gz
- c5a8e4be397972b248ca098feab9737e             8985 main/binary-arm64/Packages
- 0cb1f96042c2d47820830d6183fd4c56             2389 main/binary-arm64/Packages.gz
+ f130abb42cf50aaccdda2866e4bb74bc             8990 main/binary-amd64/Packages
+ 6eca194684eb7609a9a179167680501c             2395 main/binary-amd64/Packages.gz
+ 213f433b18092dee684d73d6ffc7383c             8986 main/binary-arm64/Packages
+ c77a053086ce383301290cdeed542a0c             2393 main/binary-arm64/Packages.gz
 SHA1:
- e4b5a66f1849704178661b72a6b65ba454cb3bbb             8990 main/binary-amd64/Packages
- df37ef3e8ce6ffde88fe947aa5b29075ea449711             2387 main/binary-amd64/Packages.gz
- 686a8cb77577e753244adb985d33df215b1f657e             8985 main/binary-arm64/Packages
- ea56480a6bce379630e5d0cbe1832b31fafbefbd             2389 main/binary-arm64/Packages.gz
+ 28fef31d8e95556229d5fa95661e272f7245703f             8990 main/binary-amd64/Packages
+ af5ae581c3b0c2606632f4d3dbec8b79da766284             2395 main/binary-amd64/Packages.gz
+ 98c7d874cb6ba3cc0924d7bd3be0affb942c2c14             8986 main/binary-arm64/Packages
+ 92a82c95879596529dcf1ea2d499dc0165b4424c             2393 main/binary-arm64/Packages.gz
 SHA256:
- daa27ed82bca5aaba80cb2194685d6017a372202acf8768441c74a4f260f028b             8990 main/binary-amd64/Packages
- 3d9c26518964f560ceeb97f0a8555204780490ecb1d3c70a44455b44c4934755             2387 main/binary-amd64/Packages.gz
- 1600b7d6d3877eb9be77f92c8b2486f0eb5dd82ab403856cc706382fc4bf6f8b             8985 main/binary-arm64/Packages
- 4619b9b088dcebf16a5ea498901541b6851d632561c8d0030178ec77547997c6             2389 main/binary-arm64/Packages.gz
+ ac062dc9a4b673d195ea56a5fc94ccbc26011a2eda96f347e5f516d93a756f28             8990 main/binary-amd64/Packages
+ 8e6665efa138da248b2da447fdf18f44342b292b4006e122a3be91d5fe743f96             2395 main/binary-amd64/Packages.gz
+ 71d2d688efa1552ccd83b084544ac794cb71a2666278f19e37a22e8b6453fb76             8986 main/binary-arm64/Packages
+ d994c7612cf110eddb9b5637fff86050966591377ec7a1fe9f8a71be5d4127e4             2393 main/binary-arm64/Packages.gz
 SHA512:
- a67c33249da4e50a6967948cc7a1ac1c526ce78e12c770d21addef63080dc6bb7a9b158cbb256f9b709c4a55aeed95e8cd289afb4c436b6a49a50800c0ade19d             8990 main/binary-amd64/Packages
- 95bc2bb947c41d53fda98d32a4e4d8d22874ea1c81a199148d84eb60357882adf676ff4bb9270a19e4d75aa2340d3e7cdaed5d55bf8c20dd6b8f00ccc042cba2             2387 main/binary-amd64/Packages.gz
- ae67d1da73d0624b15a8029a57f74d0a2a008227d6679c0825fb02fd93bb86fb3f1917a81e8bb609e9f7c12f8e347cb91cd41a04708efc9fa9d1b8a0283ffb21             8985 main/binary-arm64/Packages
- 927c2fb2da9f8abbf4b44f577ad2cd7d0d019da2d5d18172f49c17b92998affa08309517b8e380caf3c77d1138ffea0e6efdf409642f0e90f58cfc76accb7bf8             2389 main/binary-arm64/Packages.gz
+ e21cce467bf1bd38f51edee27f29344f42969d59c4ad6f2fae76072db55deadc949e9f44d4f06b7e6a74894685a28bde6ec7c0b07f762c2d567fce3ae6eae1be             8990 main/binary-amd64/Packages
+ 26727975d9e5ec4085bda8d6392a11394bdc01b80c0c14fcf278049ef0331dad15062a39aeab7aabf02cbf30ea3249bd7d4ef22a09c762373e44b61d6212ea72             2395 main/binary-amd64/Packages.gz
+ 8fc734e80df3438c878722a8d23166ae69ec8ea75c15b2792d899373f583629cb9fa9a311ab368d3eef4129f99ec18703d67ae8a95c0d5fdba1ab740d6618b02             8986 main/binary-arm64/Packages
+ 6eb296db6ca8827ae3d3b9cb9d76ce910b2c14b0c8c72f9a968d147c3992959a6d7497375176a59ebd0b52a62d8efec274d3e34c04e510774196571de506bfbd             2393 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQS5mHotRiN5bhnTsYXKVvdQNUUwrwUCavY00gAKCRDKVvdQNUUw
-rxQvAP9/3kfl0CxTLBOV8oeEIVzryDfBCfyeCmZHk7R6gh5FHgEAkbI8VqyFFYku
-goSpS8O6S5lGiDIerIcEHJ4KmGleLQU=
-=HrgX
+iHUEARYKAB0WIQS5mHotRiN5bhnTsYXKVvdQNUUwrwUCaxCikQAKCRDKVvdQNUUw
+r+ldAP4gTbSHXEGwHUOgTGi6Lb8l0nCZXUGK3AtBcrGL2c0SgAD+JdHOWyDjgMOL
+WTjbvjy0OEMeg1wKnSrEmV2i4RZAdg4=
+=yjab
 -----END PGP SIGNATURE-----

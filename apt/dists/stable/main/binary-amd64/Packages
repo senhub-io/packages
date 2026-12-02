@@ -1,28 +1,5 @@
 Package: senhub-agent-oss
 Architecture: amd64
-Version: 0.6.2-1
-Priority: optional
-Section: net
-Maintainer: Sensor Factory <support@senhub.io>
-Installed-Size: 87630
-Provides: senhub-agent
-Depends: systemd
-Conflicts: senhub-agent
-Replaces: senhub-agent
-Filename: pool/stable/main/senhub-agent-oss/senhub-agent-oss_0.6.2-1_amd64.deb
-Size: 26395122
-MD5sum: b6bfba45ef64617e64b7a74a2eef4dbf
-SHA1: 7ece3dea213e5bbd07584dbe3d60b8b1ea91df98
-SHA256: be57c94c34c77d7b3e54a6537190699e80837ea93a2a988fb8f310abcb4ef12c
-SHA512: 18250829293f61963de2d1822c63e93e3c4cb1e418f7704b37d64c7d731b6cff7b96131b66a73e92fedccd97efe51b6dac4fc0e81586b741c43777411c64cb7b
-Homepage: https://agent.senhub.io
-Description: Infrastructure monitoring agent (open-source edition)
- The SenHub Agent is a single static binary that ships metrics to
- PRTG, Nagios, Prometheus, OTLP, Zabbix and the SenHub cloud.
-License: Apache-2.0
-
-Package: senhub-agent-oss
-Architecture: amd64
 Version: 0.6.3-1
 Priority: optional
 Section: net
@@ -113,28 +90,28 @@ Description: Infrastructure monitoring agent (open-source edition)
  PRTG, Nagios, Prometheus, OTLP, Zabbix and the SenHub cloud.
 License: Apache-2.0
 
-Package: senhub-agent
+Package: senhub-agent-oss
 Architecture: amd64
-Version: 0.6.2-1
+Version: 0.7.2-1
 Priority: optional
 Section: net
 Maintainer: Sensor Factory <support@senhub.io>
-Installed-Size: 101577
-Provides: senhub-agent-oss
+Installed-Size: 95293
+Provides: senhub-agent
 Depends: systemd
-Conflicts: senhub-agent-oss
-Replaces: senhub-agent-oss
-Filename: pool/stable/main/senhub-agent/senhub-agent_0.6.2-1_amd64.deb
-Size: 29647338
-MD5sum: 15077573e6e612ffaf3b4a7ead3178e5
-SHA1: 61c74c9d42cfbca9f418db8d5822c8f0553ee796
-SHA256: 63cf0650a255c84250ad52787a3c44d94362796ae1e68300aa3ba0b763811245
-SHA512: b4bec8d117edecf5b8d9229082e139240dd0b45f6713fa0989508d23885a6152fc550a75996fd3057a63f55c82e9cc45bedb4f521ab44c06357b62f14f4a4283
+Conflicts: senhub-agent
+Replaces: senhub-agent
+Filename: pool/stable/main/senhub-agent-oss/senhub-agent-oss_0.7.2-1_amd64.deb
+Size: 29566256
+MD5sum: bed35a5731c16098d4417808d9567fbb
+SHA1: 0e4018bfdde1b3343c1f287e46fefbfcbe5ad2fe
+SHA256: d3c3a3c88c36236c2cb58b7c2c8e8704a297a69020fb01276032c44593944b4e
+SHA512: 25d40a85d034c95fc37ce5a4b5cdc51599370f48775f56683d70d4df3d2d09993eb28d7255c46712b18a8467b4a17e8f99ea163c580976dd776f0c058aadc0a1
 Homepage: https://agent.senhub.io
-Description: Infrastructure monitoring agent (full edition)
+Description: Infrastructure monitoring agent (open-source edition)
  The SenHub Agent is a single static binary that ships metrics to
  PRTG, Nagios, Prometheus, OTLP, Zabbix and the SenHub cloud.
-License: LicenseRef-SenHub-Commercial
+License: Apache-2.0
 
 Package: senhub-agent
 Architecture: amd64
@@ -222,6 +199,29 @@ MD5sum: f032b64cbc1de28f921d113ba6c1d286
 SHA1: 6f870e4c01e4df615149adbfd6733500ca88d7ba
 SHA256: 93d09d7f8e8a27177a5ca8eb7f6d7092c6da3bb35b6eac5b0c5cbc223d5f0093
 SHA512: e94a9fa6881c1ec8e7602f1d6b84b776ddd816452579c60762dd0367b292c22a509b47151c2cb00c49f165c1960da6734a17b679a447164de11e1d366d8e5341
+Homepage: https://agent.senhub.io
+Description: Infrastructure monitoring agent (full edition)
+ The SenHub Agent is a single static binary that ships metrics to
+ PRTG, Nagios, Prometheus, OTLP, Zabbix and the SenHub cloud.
+License: LicenseRef-SenHub-Commercial
+
+Package: senhub-agent
+Architecture: amd64
+Version: 0.7.2-1
+Priority: optional
+Section: net
+Maintainer: Sensor Factory <support@senhub.io>
+Installed-Size: 111056
+Provides: senhub-agent-oss
+Depends: systemd
+Conflicts: senhub-agent-oss
+Replaces: senhub-agent-oss
+Filename: pool/stable/main/senhub-agent/senhub-agent_0.7.2-1_amd64.deb
+Size: 33495196
+MD5sum: 13c918e5fe96209ba0b4959a0c26f196
+SHA1: 875649a63c22cb83c684f0fffb2f2f1a4619facd
+SHA256: 6d9b3c8c546689fb5fa2ca79443d8746ecba3799bd2bf2c22c6d225fb55c6043
+SHA512: ccfacc5a46babcac6f03a0e6861c5dd2461d3e43ddf06e16d3d21f674eb5f3f89411ff66ba85ceb410823d7e1fb554afdd5e1d94dca755f38728d8cb601236fe
 Homepage: https://agent.senhub.io
 Description: Infrastructure monitoring agent (full edition)
  The SenHub Agent is a single static binary that ships metrics to
