@@ -6,6 +6,13 @@
         {
           "channel": "beta",
           "complete": false,
+          "date": "2026-12-07T10:39:54Z",
+          "manifest_url": "https://packages.senhub.io/releases/0.7.3-rc.1/manifest.json",
+          "version": "0.7.3-rc.1"
+        },
+        {
+          "channel": "beta",
+          "complete": false,
           "date": "2026-12-02T11:59:04Z",
           "manifest_url": "https://packages.senhub.io/releases/0.7.2-rc.1/manifest.json",
           "version": "0.7.2-rc.1"
