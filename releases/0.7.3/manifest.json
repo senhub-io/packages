@@ -1,0 +1,231 @@
+{
+  "artifacts": [
+    {
+      "arch": "amd64",
+      "edition": "full",
+      "kind": "native",
+      "minisig_url": null,
+      "name": "jt400runner-linux-amd64",
+      "os": "linux",
+      "sha256": "596177efe0e04125705ccaba208acc41fc009f9bd80f49e881bbcbe2ddbe82e3",
+      "size": 115729144,
+      "url": "https://github.com/senhub-io/senhub-agent/releases/download/0.7.3/jt400runner-linux-amd64"
+    },
+    {
+      "arch": "arm64",
+      "edition": "full",
+      "kind": "native",
+      "minisig_url": null,
+      "name": "jt400runner-linux-arm64",
+      "os": "linux",
+      "sha256": "7aa6f08ba70f5970440aabd063aa65206fb1f5c2b76ac6dd1d2432d4f62ae7a8",
+      "size": 110785256,
+      "url": "https://github.com/senhub-io/senhub-agent/releases/download/0.7.3/jt400runner-linux-arm64"
+    },
+    {
+      "arch": "arm64",
+      "edition": "full",
+      "kind": "rpm",
+      "minisig_url": null,
+      "name": "senhub-agent-0.7.3-1.aarch64.rpm",
+      "os": "linux",
+      "sha256": "737e36877ad57227d2a0e2a95629c472dae6d9f16411c5ed2cc3154af7556433",
+      "size": 31407913,
+      "url": "https://github.com/senhub-io/senhub-agent/releases/download/0.7.3/senhub-agent-0.7.3-1.aarch64.rpm"
+    },
+    {
+      "arch": "amd64",
+      "edition": "full",
+      "kind": "rpm",
+      "minisig_url": null,
+      "name": "senhub-agent-0.7.3-1.x86_64.rpm",
+      "os": "linux",
+      "sha256": "80f81d15b3dc6310752b09b68f517939976fa74a7e1dc82eefae8b8739d1c126",
+      "size": 34810407,
+      "url": "https://github.com/senhub-io/senhub-agent/releases/download/0.7.3/senhub-agent-0.7.3-1.x86_64.rpm"
+    },
+    {
+      "arch": "amd64",
+      "edition": "full",
+      "kind": "msi",
+      "minisig_url": "https://github.com/senhub-io/senhub-agent/releases/download/0.7.3/senhub-agent-0.7.3-amd64.msi.minisig",
+      "name": "senhub-agent-0.7.3-amd64.msi",
+      "os": "windows",
+      "sha256": "cc01aeb1228783b8e239980a134a38370bc0a8fa9f6535f18410db17c35df85a",
+      "size": 25448448,
+      "url": "https://github.com/senhub-io/senhub-agent/releases/download/0.7.3/senhub-agent-0.7.3-amd64.msi"
+    },
+    {
+      "arch": "amd64",
+      "edition": "full",
+      "kind": "zip",
+      "minisig_url": "https://github.com/senhub-io/senhub-agent/releases/download/0.7.3/senhub-agent-linux-amd64.zip.minisig",
+      "name": "senhub-agent-linux-amd64.zip",
+      "os": "linux",
+      "sha256": "0841ab91cee1c1a68955c4cb88779acb438b381601293637943bb267916edcae",
+      "size": 30896428,
+      "url": "https://github.com/senhub-io/senhub-agent/releases/download/0.7.3/senhub-agent-linux-amd64.zip"
+    },
+    {
+      "arch": "arm64",
+      "edition": "full",
+      "kind": "zip",
+      "minisig_url": "https://github.com/senhub-io/senhub-agent/releases/download/0.7.3/senhub-agent-linux-arm64.zip.minisig",
+      "name": "senhub-agent-linux-arm64.zip",
+      "os": "linux",
+      "sha256": "a83688332e801322c81b116561937eceecb427731c52ef1c12654c00362d6640",
+      "size": 27762922,
+      "url": "https://github.com/senhub-io/senhub-agent/releases/download/0.7.3/senhub-agent-linux-arm64.zip"
+    },
+    {
+      "arch": "arm64",
+      "edition": "oss",
+      "kind": "rpm",
+      "minisig_url": null,
+      "name": "senhub-agent-oss-0.7.3-1.aarch64.rpm",
+      "os": "linux",
+      "sha256": "441af01e583f1c5705a0818fc52b1ccd74887c2294cab06c2d30e090189e5249",
+      "size": 27595880,
+      "url": "https://github.com/senhub-io/senhub-agent/releases/download/0.7.3/senhub-agent-oss-0.7.3-1.aarch64.rpm"
+    },
+    {
+      "arch": "amd64",
+      "edition": "oss",
+      "kind": "rpm",
+      "minisig_url": null,
+      "name": "senhub-agent-oss-0.7.3-1.x86_64.rpm",
+      "os": "linux",
+      "sha256": "ce61797baa0a1e46c03ffbd1c0d816e893ab557ce222167cd78e5c967f9fddb6",
+      "size": 30665512,
+      "url": "https://github.com/senhub-io/senhub-agent/releases/download/0.7.3/senhub-agent-oss-0.7.3-1.x86_64.rpm"
+    },
+    {
+      "arch": "amd64",
+      "edition": "oss",
+      "kind": "msi",
+      "minisig_url": "https://github.com/senhub-io/senhub-agent/releases/download/0.7.3/senhub-agent-oss-0.7.3-amd64.msi.minisig",
+      "name": "senhub-agent-oss-0.7.3-amd64.msi",
+      "os": "windows",
+      "sha256": "2f784ab05058b5d0f636866333f8b1a27ad1c1678f1c70362428aad80d102873",
+      "size": 22462464,
+      "url": "https://github.com/senhub-io/senhub-agent/releases/download/0.7.3/senhub-agent-oss-0.7.3-amd64.msi"
+    },
+    {
+      "arch": "amd64",
+      "edition": "oss",
+      "kind": "zip",
+      "minisig_url": "https://github.com/senhub-io/senhub-agent/releases/download/0.7.3/senhub-agent-oss-linux-amd64.zip.minisig",
+      "name": "senhub-agent-oss-linux-amd64.zip",
+      "os": "linux",
+      "sha256": "ddd77dce703fef28561d428f8273219dcd8caae664320248da5a4d01dd2d17ce",
+      "size": 27070731,
+      "url": "https://github.com/senhub-io/senhub-agent/releases/download/0.7.3/senhub-agent-oss-linux-amd64.zip"
+    },
+    {
+      "arch": "arm64",
+      "edition": "oss",
+      "kind": "zip",
+      "minisig_url": "https://github.com/senhub-io/senhub-agent/releases/download/0.7.3/senhub-agent-oss-linux-arm64.zip.minisig",
+      "name": "senhub-agent-oss-linux-arm64.zip",
+      "os": "linux",
+      "sha256": "145eae82ca9dc42e7cbf50f45b4bf0053dbb518f2b8217840e902b893771673d",
+      "size": 24264171,
+      "url": "https://github.com/senhub-io/senhub-agent/releases/download/0.7.3/senhub-agent-oss-linux-arm64.zip"
+    },
+    {
+      "arch": "amd64",
+      "edition": "oss",
+      "kind": "zip",
+      "minisig_url": "https://github.com/senhub-io/senhub-agent/releases/download/0.7.3/senhub-agent-oss-windows-amd64.zip.minisig",
+      "name": "senhub-agent-oss-windows-amd64.zip",
+      "os": "windows",
+      "sha256": "996a42b119a49a985bf47ddafec98f76a3baaaadf2f351b627650bff568b8080",
+      "size": 28344099,
+      "url": "https://github.com/senhub-io/senhub-agent/releases/download/0.7.3/senhub-agent-oss-windows-amd64.zip"
+    },
+    {
+      "arch": "amd64",
+      "edition": "oss",
+      "kind": "deb",
+      "minisig_url": null,
+      "name": "senhub-agent-oss_0.7.3-1_amd64.deb",
+      "os": "linux",
+      "sha256": "d67b695e4b803d191d3e3220fb9e15d4e6aa6f630d1f2ac688ed1cbff54278bb",
+      "size": 29581610,
+      "url": "https://github.com/senhub-io/senhub-agent/releases/download/0.7.3/senhub-agent-oss_0.7.3-1_amd64.deb"
+    },
+    {
+      "arch": "arm64",
+      "edition": "oss",
+      "kind": "deb",
+      "minisig_url": null,
+      "name": "senhub-agent-oss_0.7.3-1_arm64.deb",
+      "os": "linux",
+      "sha256": "30aad5f3a01a728c0d9bd64ed665fc0c182179943b31aaf18866f693d06116d2",
+      "size": 26769422,
+      "url": "https://github.com/senhub-io/senhub-agent/releases/download/0.7.3/senhub-agent-oss_0.7.3-1_arm64.deb"
+    },
+    {
+      "arch": "amd64",
+      "edition": "full",
+      "kind": "zip",
+      "minisig_url": "https://github.com/senhub-io/senhub-agent/releases/download/0.7.3/senhub-agent-windows-amd64.zip.minisig",
+      "name": "senhub-agent-windows-amd64.zip",
+      "os": "windows",
+      "sha256": "47f8956b6af565affcf75b125dc9e5eba5761dd03440b91fa0ecf9bd9c92c33c",
+      "size": 32263304,
+      "url": "https://github.com/senhub-io/senhub-agent/releases/download/0.7.3/senhub-agent-windows-amd64.zip"
+    },
+    {
+      "arch": "amd64",
+      "edition": "full",
+      "kind": "deb",
+      "minisig_url": null,
+      "name": "senhub-agent_0.7.3-1_amd64.deb",
+      "os": "linux",
+      "sha256": "6f98e4f1f77b6fd89389859eb1f4361601c2c9e017f6e4fa18f69145a6c88a7e",
+      "size": 33508162,
+      "url": "https://github.com/senhub-io/senhub-agent/releases/download/0.7.3/senhub-agent_0.7.3-1_amd64.deb"
+    },
+    {
+      "arch": "arm64",
+      "edition": "full",
+      "kind": "deb",
+      "minisig_url": null,
+      "name": "senhub-agent_0.7.3-1_arm64.deb",
+      "os": "linux",
+      "sha256": "ccb822abfe3b852f767621313c56342d929773fd57d033e6684cf082bf5e72c5",
+      "size": 30451904,
+      "url": "https://github.com/senhub-io/senhub-agent/releases/download/0.7.3/senhub-agent_0.7.3-1_arm64.deb"
+    }
+  ],
+  "channel": "stable",
+  "charts": [
+    {
+      "digest": "sha256:1b4fbe71b2ae7711d4034bc97182aaac8b656bb314a41072a85a406536db7c01",
+      "repo": "ghcr.io/senhub-io/charts/senhub-agent",
+      "version": "0.7.3"
+    }
+  ],
+  "commit": "cfc8daaf5561c6d61f96a6b245f191607659ebb3",
+  "complete": true,
+  "date": "2026-12-07T14:24:15Z",
+  "images": [
+    {
+      "digest": "sha256:2cec540bcf7c5f5b23ac3b570d9c7a269bd8fbad66abef41a4a624d561ca4de5",
+      "edition": "full",
+      "repo": "ghcr.io/senhub-io/senhub-agent",
+      "tag": "0.7.3"
+    },
+    {
+      "digest": "sha256:b761b229ab4da0dcaa8a3734a03a31c42a4e3520cf68f9bcb775cb9348ea7b21",
+      "edition": "oss",
+      "repo": "ghcr.io/senhub-io/senhub-agent-oss",
+      "tag": "0.7.3"
+    }
+  ],
+  "schema_version": 1,
+  "signing_key_url": "https://packages.senhub.io/releases/minisign.pub",
+  "signing_pending": [],
+  "version": "0.7.3"
+}
