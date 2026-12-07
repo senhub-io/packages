@@ -1,28 +1,28 @@
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Wed, 02 Dec 2026 22:58:25 +0000
+Date: Mon, 07 Dec 2026 14:17:05 +0000
 Description: SenHub Agent packages (stable channel)
 Label: SenHub Agent
 Origin: Sensor Factory
 Suite: stable
 MD5Sum:
- f130abb42cf50aaccdda2866e4bb74bc             8990 main/binary-amd64/Packages
- 6eca194684eb7609a9a179167680501c             2395 main/binary-amd64/Packages.gz
- 213f433b18092dee684d73d6ffc7383c             8986 main/binary-arm64/Packages
- c77a053086ce383301290cdeed542a0c             2393 main/binary-arm64/Packages.gz
+ 618da67a247edb26f8d38e66e707a32b             8990 main/binary-amd64/Packages
+ 2d18d02a80d6a3acfd4f3df4e592194c             2390 main/binary-amd64/Packages.gz
+ 0c72e9c538f4ee839841bd2d22e1f95f             8987 main/binary-arm64/Packages
+ 437647a49e0eb44bdc988e6a4c9b2f1d             2387 main/binary-arm64/Packages.gz
 SHA1:
- 28fef31d8e95556229d5fa95661e272f7245703f             8990 main/binary-amd64/Packages
- af5ae581c3b0c2606632f4d3dbec8b79da766284             2395 main/binary-amd64/Packages.gz
- 98c7d874cb6ba3cc0924d7bd3be0affb942c2c14             8986 main/binary-arm64/Packages
- 92a82c95879596529dcf1ea2d499dc0165b4424c             2393 main/binary-arm64/Packages.gz
+ d10aa05b65a137e3b2d31a80e977e5254d939656             8990 main/binary-amd64/Packages
+ f7044dccc535090d1fa72d3270f556b94910db6a             2390 main/binary-amd64/Packages.gz
+ 30783e83fb38acf2c42e2160cc02dbb9ed47987b             8987 main/binary-arm64/Packages
+ 408942d6edd0dd0df884584fb6226986361c7484             2387 main/binary-arm64/Packages.gz
 SHA256:
- ac062dc9a4b673d195ea56a5fc94ccbc26011a2eda96f347e5f516d93a756f28             8990 main/binary-amd64/Packages
- 8e6665efa138da248b2da447fdf18f44342b292b4006e122a3be91d5fe743f96             2395 main/binary-amd64/Packages.gz
- 71d2d688efa1552ccd83b084544ac794cb71a2666278f19e37a22e8b6453fb76             8986 main/binary-arm64/Packages
- d994c7612cf110eddb9b5637fff86050966591377ec7a1fe9f8a71be5d4127e4             2393 main/binary-arm64/Packages.gz
+ 6538b9aca96a664160da6fcf6a3b6fb67acc683fec904f295697ee3734bdb872             8990 main/binary-amd64/Packages
+ 4f36406cff36fc4c0904f8a9e6fa6dae987a0dd90857581dc9c4524eb2995a3b             2390 main/binary-amd64/Packages.gz
+ 2be64d12f7ad90442a9aee3f94eba368c8b206be448ef617d3dfdd3c0a6b91d5             8987 main/binary-arm64/Packages
+ dae1ec270a8d10bc3b75cf3a0d89015f0658f51cbae619241b95d65d240644b0             2387 main/binary-arm64/Packages.gz
 SHA512:
- e21cce467bf1bd38f51edee27f29344f42969d59c4ad6f2fae76072db55deadc949e9f44d4f06b7e6a74894685a28bde6ec7c0b07f762c2d567fce3ae6eae1be             8990 main/binary-amd64/Packages
- 26727975d9e5ec4085bda8d6392a11394bdc01b80c0c14fcf278049ef0331dad15062a39aeab7aabf02cbf30ea3249bd7d4ef22a09c762373e44b61d6212ea72             2395 main/binary-amd64/Packages.gz
- 8fc734e80df3438c878722a8d23166ae69ec8ea75c15b2792d899373f583629cb9fa9a311ab368d3eef4129f99ec18703d67ae8a95c0d5fdba1ab740d6618b02             8986 main/binary-arm64/Packages
- 6eb296db6ca8827ae3d3b9cb9d76ce910b2c14b0c8c72f9a968d147c3992959a6d7497375176a59ebd0b52a62d8efec274d3e34c04e510774196571de506bfbd             2393 main/binary-arm64/Packages.gz
+ 4ca803cdd5f952ea19a21a92444256a59ee60a4fc852fa0fd4406c6ae015f8e2b81c2bbcfe047fcc27ddc28695e9535b61e327d961d716645d508b840aac1439             8990 main/binary-amd64/Packages
+ 968db4a6a0bdad0deeb0685bba03375a0d0563ab75914f216ea62748a5f9cbac6e964bd02eee92688f9a4ab5e05c57cad6a81d2f6136fd8bcdb32d1487987d57             2390 main/binary-amd64/Packages.gz
+ 2ad023b5fdd3010e6838503b2002c5d3994d307422e5d57906137b27a27c2291028f23ec7711b85fb4434adce042d29cd31c3c7f91a6b5a2b0369a954f7b64f6             8987 main/binary-arm64/Packages
+ 6928cbe99a502bf9a013baec311a85e61f32d4a27ecb0d8d4781ef55f27235d4323ae5e285523f1a67599e748884c881caf12c3756adf37a9863f84b099304a2             2387 main/binary-arm64/Packages.gz
